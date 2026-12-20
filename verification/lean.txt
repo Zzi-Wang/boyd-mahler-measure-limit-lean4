@@ -1,0 +1,289 @@
+Checked manuscript hashes for 9 files.
+Source scan passed for 102 Lean files.
+Mathlib b19a33db3379b26e9dd8e640ee93c4f0548fca0a
+Checked 9 package revisions.
+Lean (version 4.37.0, x86_64-w64-windows-gnu, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+Elaborated both statements using Mathlib alone.
+Built Boyd.Entropy.DigitTails 1d1115ca411e4bc1902a6e3afee9ecc83b6212f46e91f1045dfbc1a87366f56a
+Built Boyd.Entropy.PointwiseBounds 09e5e3e695abc641321ac49fcce98497410b11295cd7f921707a9325a65b25f3
+Built Boyd.Entropy.SmallVariance 9fd9db10ea3c788f792320d996131d36dc6a9bfa08f72474890cb87e167629b3
+Built Boyd.Entropy.GaussianComparison 0581ed07e1938eee6267bfa652b754b248c36dc2e754fe2fa9d15d3690c9ed15
+Built Boyd.Entropy.LargeVariance 278a3775d492d6606d2012b6b734c2120a96c266fbc9ea4a4025691eb2576396
+Built Boyd.Entropy.Rounding b1ff88a546cd5ea3d6ea5f94122cd0af58bdae6ae4e927673edae514155ce34a
+Built Boyd.Entropy.Shifts ab44d0e510dc47c64534d439e084b57dd8913737b318d82dad168132cba3a046
+Built Boyd.Entropy.Ranking 02d018844e739a9c3f19116842f6729b4b423d153114032644614aaf7f1e8e20
+Built Boyd.Entropy.Scales 7a7c4d30c93e6b14184371107dba9aadc07dc2d31dd134ce790e04ba24ad4717
+Built Boyd.Entropy.Subadditivity 2fcce38618f9d4b4ce915efb69e2311934de2730793fdbfc0b8112d4d1882ef1
+Built Boyd.Entropy.UniformSamples 77afa605f7d91c154c039994a00809f219b1aff61e4baf34d41885c348b1a0e3
+Built Boyd.Entropy.TailComparison a7712a1efbf806ccf468877186c40ce3ddefad2137f98a58869379b3df7705e9
+Built Boyd.Entropy.LocalVariance f9855edbec4ba7d4a271c7d68727d33ee8d6b48fa3af88c06ff7793c982a058d
+Built Boyd.Entropy.TotalEntropy 54fe9ea2bd2282eb99e0c027e5e57c8c5271c256de001a6b8454334d8431752f
+Built Boyd.Entropy.Collision f4e5d77e19dc5813e868de0515760f563d3b72ede6314888173c7e9ba427fcdc
+Built Boyd.Sparse.DiscreteSeparation 7d04e449479e681d867e4a55e8123fa888735e8d47a04c3531d5764fa587afd8
+Built Boyd.Sparse.PowerSeries 98129993c08cad83b20d2b65cfb01466d2e82dfd81b6c1072b48ff7dde63bbb3
+Built Boyd.Sparse.FirstCoefficient 37ef35650b2ffd5857c6ede1b2f4b728d2de4ea684381417dea9f08ffe2e310f
+Built Boyd.Sparse.OrderedGroups a2deb6d5206d65619c742708dc25733fd6fcbfbbfdc20a7297ade21eabb29dcd
+Built Boyd.Sparse.FourierCoefficients 505cc1d19015de61e9ed58ff8982705eeaadc68ea09614c8605a42a34dbff065
+Built Boyd.Sparse.FejerKernel 307d60d655b563af6db1ce3950720cc8ed328f35d14b219114fb9ee3752e58fb
+Built Boyd.Sparse.FejerBoxes 1421e92fd9622924168f8d59b76c55acee70c19967363ade20edbd06e60654fd
+Built Boyd.Sparse.FejerMeans 1cd0f7e73d11f9b8f59ede691e4d0f68c343e1546b949b0693af678fcd140218
+Built Boyd.Sparse.PositivePart 5c1215cb669569c6d190ce80ee00bcd68f7973cf8af5a0d1839aa58c2c3f9c33
+Built Boyd.Sparse.Multipliers 17875054407daecb00658e9de4b3b69d4bc6219af0dbf8d714ddb293b3ab5be6
+Built Boyd.Sparse.WeakConvergence d98e9117494383e327bd56785f6089a339a6ea35ede3f881391b87aa7f487618
+Built Boyd.Sparse.WeakProducts e35be9363e57bbd3c2d23c0317472e30b55d991de44478f7eb22fc96047d48d6
+Built Boyd.Sparse.Energy 6c4494fbf9aa19f3cdc19895f13bfd745af0edf1b797ffc71fc98d91383b8022
+Built Boyd.Sparse.TorusSlices 8f469de61bf7e40760b96877a74e85fd9a73b658daf21c9509f7aa357132202d
+Built Boyd.Sparse.LogIntegrability aff76b4c44ef33f4cb45f305b640e797829029485d3d69e8ca6a16532681a11f
+Built Boyd.Sparse.Majorant ab433fd92112042462a38c97ebbea370c78c40aa1b648c89b881feb86c52055a
+Built Boyd.Sparse.QuotientTheorem c7430fbffb1b97611c1db1ed9041e11763b345327aad5dc7212bb18e664ef8aa
+Built Boyd.Statement bcd7aac1421984019a0caa6af217b92be9d38fedf24c12a2699158c57be4d7f9
+Built Boyd.Specialization.FixedWords 07b1661978c61c23ca507d89eb2a6fcc15ac5cadb9300195c4242005f9238002
+Built Boyd.Specialization.RelationLattice 0b52a93e054303e723ee491ac0083868b91498b5978d0677d7b9047d89f989f3
+Built Boyd.Specialization.Substitution 37af4492c0afed80dd04feb70b4bba25bf6f6445e1fba0733d3e10870bf5a8e3
+Built Boyd.Specialization.BalancedPairs c32604da7b8dbb841964b10bc1025cdd98f71826825e20433f6fd18121f25c06
+Built Boyd.Specialization.LaurentFactorization e700af6591d4913aab5fae9df8dde04672ad5dc991095a76f8b634c0892c8244
+Built Boyd.Sparse.Converse 72b5dd73f199ba7cf239cfc0ca472669ad183bac59b1def12be230c75263c15e
+Built Boyd.Specialization.EnergyBounds d7db282bec0f7ceeefa2cab96be81aeaa73b8fc973147be87ab103bc093c411f
+Built Boyd.Specialization.UnimodularMaps 16fbbcccfdcbe0536e3c85b9b6ba2abcce9d4866ca7b5da245ed2fbb6eb08760
+Built Boyd.Specialization.GradedQuotients d2f5e10f5334753b6dcfc333c1d467012883da10cfa14e14655a9ea596f4212c
+Built Boyd.Specialization.NewtonDimension 9b6883f26eb4575be046a0df2134a7b26a204983104102ce577cc15a0a8c9416
+Built Boyd.Specialization.SublevelSets d23fb7ccf9a13faea26f92d5d14cba2092f44aa5d8c75cbdd2c77db7d7fde91c
+Built Boyd.Specialization.BoydLawton 8e4a1f92bd02418a003133b7d50864911e17e5b768e967736a9cbcc7af4a768b
+Built Boyd.Specialization.TorsionRoots 311bf603afbdff94ee3bdf046c9c4bba44fa78ce086022716bc1885eaa9aad0d
+Built Boyd.LowerBound.Blaschke 4125418fb41743b5f634370f5e9298581b366e2711724d37b4b93200b84334b5
+Built Boyd.LowerBound.Smyth 6c410d058bc709a9d31acd49b7bdfec7afb0b6fdb00a86e62d1c13d714470aa5
+Built Boyd.Attainment.Trinomials c02d3a5afc352eb07ae50983b82a6482a48b28b1f4b85340572ee5296df39f6d
+Built Boyd.LowerBound.RationalEstimates f98a2936bf257a671bd19b97831aa797ed8977ac96bda9233aa490b40cddc18f
+Built Boyd.LowerBound.NewtonGeometry f3886a46c9360fa6abd374c02a993a7029b7efee5aac23be344084ba0f0faa64
+Built Boyd.LowerBound.MatchedDirections fd4795a3bfa4f7f4b70cf268a968f7ce2db9f2e17f541ca4bbf926582b412d86
+Built Boyd.Relations.Resultants 1522cf8c8399c1d419bab6c0ef7badbb97f57391bab0cb7a5ad2db11d1caa173
+Built Boyd.Relations.PlaneRestriction b83fb93e1eba003f8f5b49806b8c4b77b5556cb0b7c57cc6c50967735c2da53b
+Built Boyd.Relations.MonomialDirections 39a5bc0023dd0333ac33c8bf45a6707068c500a309227aadb40ecd96b672e9fa
+Built Boyd.Relations.SliceEquations 42db9234c77aec73393e62b57847fc11564982145b991bedf8bb1dfbb38141cc
+Built Boyd.Heights.Dobrowolski a94fb1bfa9da48cb3ea1975b88dcf51611bb0dc1552cb92010bb97b09a52cd62
+Built Boyd.Heights.ExponentGaps f295da6e26d84a7bf52be9206be0871c7304558133cc3e55f141fac89258e4cb
+Built Boyd.Specialization.LowRank 1d44e15f5980539317d2596dcb8350a964f18a184813d752738f6172c3d3b1a2
+Built Boyd.Heights.TorusPoints 1b1f53d5ca37ef24ca2509bcd5d5192a180baa147ba887410f7f54126db9a962
+Built Boyd.Relations.FiniteIntersections a24263f52a74076a1b6adee072b59e4b0e82971bec7d03b636a836f197767c54
+Built Boyd.Heights.DegreeBounds 59af11235d0b4f8203cdd8a2b2523a95443507bf8a55150f48547a20388c76b6
+Built Boyd.Relations.ConjugatePoints a691edde21d2d0554d334681d7b67241fcb8c464b6bb1490b30b04dd9c0b1320
+Built Boyd.Relations.PlaneComponents e7d473e5e380f6852018e856c5f5afef03ae132f0937640d0bf078c482c09a60
+Built Boyd.Relations.IsolatedPoints 54f1402609128e0bab9fd9ab51472ad090d6ce85ae2c57829d63b7c14721032b
+Built Boyd.Relations.PlaneSections bde05ec3e49e07c62b384a3f97f65e1e9ba7774a76683d451c5a38ccb51db0a3
+Built Boyd.Relations.TranslateDescent 994526a8faf455e36289fa69eb89efe6e07b3a308b5ca20ea635716d40e6cd51
+Built Boyd.Relations.PrimitiveReduction 28ecbb2906c844676dfecd1171941c827cffef3e51e97db1dff975b524dfd6fb
+Built Boyd.Relations.RankZeroAndOne fbbc0bb4da92ed43bed2419b10a378d9849774eceefc5503d52cdd4a01ced2ca
+Built Boyd.Relations.RankTwo 2e7bdd88023e1bec0f33b4b676a5a410541d17ab0860d932e39671f13d720076
+Built Boyd.Differential.PowerSeries b9b6f2c3ebdefffb8c6cc7cd0340bb5249a03a7dcf9a0e6d51f43d869121b910
+Built Boyd.Differential.FieldExtensions a7c09fbf26281ffcb576c1a7099bdd1193a74af74bfb8c3efba05dea2a9265d3
+Built Boyd.Curves.Elimination d8f5fcd1810816d9be89046e24ac3b61a454c980fe2b8b44c471adf969a5f85e
+Built Boyd.Curves.GenericPoint 48f24981b064a45f03f007c460f6189c7da463d3ac52b244e98738242f1970e5
+Built Boyd.Curves.PlaneEvaluation 6cb024ea8bc3a7c30f7a353658129bcaabd77add08174b2aa973f8cd4d92e049
+Built Boyd.Curves.ConstantSlope a6f2d4d7c859a41ffaaa93557bfe61423fb5abcaf40fb0aa222dc633236f9f07
+Built Boyd.Differential.TraceAndNorm 76c7372ab60d1ca98d3ca8059cc6b4a07007cccc4ebb964eddb9f5a27a20203a
+Built Boyd.Differential.RationalFunctions 4fcf29ab9edb2a76bc33f566d49c8fbc0464e45195afd71714b76b8668b6f993
+Built Boyd.Differential.Rosenlicht 7cebbc7f342fca1df919bb0b0b22e15d04a4ba1e6fd0338a98c89ed0524e4540
+Built Boyd.Differential.Ax b99a347ed8e5977234a0bd46d67ee16e95caaa34f01f809be7615e8243d49728
+Built Boyd.Curves.TranscendenceDegree 990be1d8e30186356752a82f8a3251207a46efd9bb6dd8b2887db6532844c850
+Built Boyd.Differential.Taylor 075c18d382d33e87897866a3ad7d32a405ef6552dc944a6cf7b2f37f67eeec0b
+Built Boyd.Relations.Uniformity 32a033a34717b9d1d78a38914caf30b9a02f359fd111aadd8a401188937378cb
+Built Boyd.Curves.FormalArcs 7eb6eee3264571e1263507bc857093eee2b20215196a5640df9a2b603b9c8352
+Built Boyd.Specialization.ReducedPairs 43c2b493aa27fe2c4dab525ffcb06e685f4c47086d47d657f5479380a4e0622d
+Built Boyd.Specialization.Irreducibility 011642db54ac0db9f7fbc2693689b71e57afa3864a1889dd940d4ea4a0277a8f
+Built Boyd.Specialization.LimitPairs 14c0cb6347331fc1351ff76b4a61fbf8e571dcc437d85a07aa1013f742de4730
+Built Boyd.Specialization.CoefficientLists 293d180058af582b1bd55e731683a28e539e3cc378860c197d2aba6b1cf1b8ca
+Built Boyd.Specialization.UnivariateQuotients bf623af76d8670779dc0df70aa1bb008f02bc78321d9cfceed040c517b5d9024
+Built Boyd.LowerBound.FirstLayer a4712f5ab5e3bea3d177ae6ee0bb31794fcb9eb54701d250053e0966b4c2a61b
+Built Boyd.LowerBound.IntermediateLayers 47c6da69fffa864bbe464bfb99502608cf33822018c06e30b85b530bdb4b2656
+Built Boyd.LowerBound.CoefficientEnvelope 186e5d439cfd43ded285fee324f5d1808b06d55ac28c0e2c555ac11bd4645970
+Built Boyd.LowerBound.SecondCoefficient 3802d1d315df2e241e0624e825818d410c613dcdfa1875becd2cfaf5046a1d81
+Built Boyd.LowerBound.DiscreteTests 926d5268dbef9dbb546c9960fd2181b7e3f43c5cb42aa13d43d083b5c7311fe5
+Built Boyd.LowerBound.Multivariate 6791b0384836fd1859659539d0afb6449c90d5d81fea2532d209554dcc8dd6c1
+Built Boyd.LimitReduction c683413ba13bbb5b0e436c2c31a9b81d853a39b0808cca0ca081911c25b56f36
+Built Boyd.Relations.Induction d4feb965c2f079ec610946609a98c66a339c496732a03c08f563285eaf26f497
+Built Boyd.Curves.CommonComponents aa83b5bc08dc7ea69035ba2e1c4b9ec0351feece21522a0d799043dd05b79cf7
+Built Boyd.FirstLimit 6a5d026df8c89436973e9f6130b902691a59441e338c3ff328700ab9ba25b47d
+Built Boyd.Explicit d17015cb863d364fd3e919f45b94ba31c58205ed60c4b6c4fe50cfae74f3c247
+Built Boyd.Sparse.Cantor 595990b7933f60b64cc27d48d13550169196c21f5736b6dd571a788ffbcfd898
+Built Boyd da61b9dba578f378e2163cc846bb5697045a1a1a15bd2e17a42e3b349bbd76ca
+Both theorem types match the independent statements by definitional equality.
+FirstLimit.statement_check :
+  FirstLimit.FirstLimitStatement ↔
+    FirstLimit.clusterByRoots FirstLimit.rho ∧ ∀ (x : ℝ), FirstLimit.clusterByRoots x → FirstLimit.rho ≤ x
+'Manuscript.D23.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.boyd_lawton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.dobrowolski_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.finite_relations_for_bivariate_resultant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.bounded_exponent_of_height_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.finrank_le_bivariate_bezout_off_common_components' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Manuscript.D26.planePolynomial_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.finite_perpendicular_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.exponent_difference_mul_height_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.height_bound_or_translated_common_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.large_exponent_section_or_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.coprime_equations_of_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.finite_relations_of_common_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.section_outside_translates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.number_field_of_specialization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.pairRelations_of_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.pairRelations_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.pairRelations_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.pairRelations_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.finite_relations_of_common_curve_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstLimit.eligible_toLaurent_relPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstLimit.Sparse.specialize_reduced_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstLimit.Sparse.primitive_common_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstLimit.Sparse.specialization_log_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstLimit.Sparse.specialization_measure_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstLimit.Sparse.ordinary_sparse_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstLimit.Sparse.bounded_words_subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.small_rank_eventually_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstLimit.multivariate_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Manuscript.D26.finite_relation_bound : FirstLimit.FiniteRelationBound
+'FirstLimit.torsion_specialization_of_finite_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstLimit.lower_bound_of_torsion_specialization' depends on axioms: [propext, Classical.choice, Quot.sound]
+FirstLimit.first_limit : IsLeast (derivedSet FirstLimit.spectrum) FirstLimit.rho
+'Manuscript.D26.ax_theorem_powerSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.common_curve_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.finite_relation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstLimit.rho_mem_derivedSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstLimit.rho_le_of_mem_derivedSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstLimit.first_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstLimit.first_limit_by_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+FirstLimit.irreducible_boyd :
+  have L :=
+    rexp
+      ((2 * π)⁻¹ *
+        ∫ (t : ℝ) in 0..2 * π,
+          (2 * π)⁻¹ * ∫ (s : ℝ) in 0..2 * π, log ‖1 + Complex.exp (↑t * Complex.I) + Complex.exp (↑s * Complex.I)‖);
+  have A := fun x =>
+    ∀ (ε : ℝ),
+      0 < ε →
+        ∃ P,
+          Irreducible P ∧
+            eval 0 P ≠ 0 ∧
+              (∃ i ≤ P.natDegree, P.coeff (P.natDegree - i) ≠ P.coeff i) ∧
+                (∃ j ≤ P.natDegree, P.coeff (P.natDegree - j) ≠ -P.coeff j) ∧
+                  have F := map (Int.castRingHom ℂ) P;
+                  have m := ‖F.leadingCoeff‖ * (Multiset.map (fun z => max 1 ‖z‖) F.roots).prod;
+                  0 < |m - x| ∧ |m - x| < ε;
+  A L ∧ ∀ (x : ℝ), A x → L ≤ x
+'FirstLimit.irreducible_boyd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstLimit.inner_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstLimit.outer_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.section_arc_of_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.finite_relations_for_section_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.rosenlicht_exact_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.trdeg_le_of_vanish_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.generic_plane_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.translate_of_constant_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Manuscript.D26.section_arc_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Standard axiom whitelist checked for 2754 declarations.
+Replayed Boyd
+Replayed Boyd.Attainment.Trinomials
+Replayed Boyd.Audit
+Replayed Boyd.AuditTarget
+Replayed Boyd.Curves.CommonComponents
+Replayed Boyd.Curves.ConstantSlope
+Replayed Boyd.Curves.Elimination
+Replayed Boyd.Curves.FormalArcs
+Replayed Boyd.Curves.GenericPoint
+Replayed Boyd.Curves.PlaneEvaluation
+Replayed Boyd.Curves.TranscendenceDegree
+Replayed Boyd.Differential.Ax
+Replayed Boyd.Differential.FieldExtensions
+Replayed Boyd.Differential.PowerSeries
+Replayed Boyd.Differential.RationalFunctions
+Replayed Boyd.Differential.Rosenlicht
+Replayed Boyd.Differential.Taylor
+Replayed Boyd.Differential.TraceAndNorm
+Replayed Boyd.Entropy.Collision
+Replayed Boyd.Entropy.DigitTails
+Replayed Boyd.Entropy.GaussianComparison
+Replayed Boyd.Entropy.LargeVariance
+Replayed Boyd.Entropy.LocalVariance
+Replayed Boyd.Entropy.PointwiseBounds
+Replayed Boyd.Entropy.Ranking
+Replayed Boyd.Entropy.Rounding
+Replayed Boyd.Entropy.Scales
+Replayed Boyd.Entropy.Shifts
+Replayed Boyd.Entropy.SmallVariance
+Replayed Boyd.Entropy.Subadditivity
+Replayed Boyd.Entropy.TailComparison
+Replayed Boyd.Entropy.TotalEntropy
+Replayed Boyd.Entropy.UniformSamples
+Replayed Boyd.Explicit
+Replayed Boyd.FirstLimit
+Replayed Boyd.Heights.DegreeBounds
+Replayed Boyd.Heights.Dobrowolski
+Replayed Boyd.Heights.ExponentGaps
+Replayed Boyd.Heights.TorusPoints
+Replayed Boyd.LimitReduction
+Replayed Boyd.LowerBound.Blaschke
+Replayed Boyd.LowerBound.CoefficientEnvelope
+Replayed Boyd.LowerBound.DiscreteTests
+Replayed Boyd.LowerBound.FirstLayer
+Replayed Boyd.LowerBound.IntermediateLayers
+Replayed Boyd.LowerBound.MatchedDirections
+Replayed Boyd.LowerBound.Multivariate
+Replayed Boyd.LowerBound.NewtonGeometry
+Replayed Boyd.LowerBound.RationalEstimates
+Replayed Boyd.LowerBound.SecondCoefficient
+Replayed Boyd.LowerBound.Smyth
+Replayed Boyd.Relations.ConjugatePoints
+Replayed Boyd.Relations.FiniteIntersections
+Replayed Boyd.Relations.Induction
+Replayed Boyd.Relations.IsolatedPoints
+Replayed Boyd.Relations.MonomialDirections
+Replayed Boyd.Relations.PlaneComponents
+Replayed Boyd.Relations.PlaneRestriction
+Replayed Boyd.Relations.PlaneSections
+Replayed Boyd.Relations.PrimitiveReduction
+Replayed Boyd.Relations.RankTwo
+Replayed Boyd.Relations.RankZeroAndOne
+Replayed Boyd.Relations.Resultants
+Replayed Boyd.Relations.SliceEquations
+Replayed Boyd.Relations.TranslateDescent
+Replayed Boyd.Relations.Uniformity
+Replayed Boyd.Sparse.Cantor
+Replayed Boyd.Sparse.Converse
+Replayed Boyd.Sparse.DiscreteSeparation
+Replayed Boyd.Sparse.Energy
+Replayed Boyd.Sparse.FejerBoxes
+Replayed Boyd.Sparse.FejerKernel
+Replayed Boyd.Sparse.FejerMeans
+Replayed Boyd.Sparse.FirstCoefficient
+Replayed Boyd.Sparse.FourierCoefficients
+Replayed Boyd.Sparse.LogIntegrability
+Replayed Boyd.Sparse.Majorant
+Replayed Boyd.Sparse.Multipliers
+Replayed Boyd.Sparse.OrderedGroups
+Replayed Boyd.Sparse.PositivePart
+Replayed Boyd.Sparse.PowerSeries
+Replayed Boyd.Sparse.QuotientTheorem
+Replayed Boyd.Sparse.TorusSlices
+Replayed Boyd.Sparse.WeakConvergence
+Replayed Boyd.Sparse.WeakProducts
+Replayed Boyd.Specialization.BalancedPairs
+Replayed Boyd.Specialization.BoydLawton
+Replayed Boyd.Specialization.CoefficientLists
+Replayed Boyd.Specialization.EnergyBounds
+Replayed Boyd.Specialization.FixedWords
+Replayed Boyd.Specialization.GradedQuotients
+Replayed Boyd.Specialization.Irreducibility
+Replayed Boyd.Specialization.LaurentFactorization
+Replayed Boyd.Specialization.LimitPairs
+Replayed Boyd.Specialization.LowRank
+Replayed Boyd.Specialization.NewtonDimension
+Replayed Boyd.Specialization.ReducedPairs
+Replayed Boyd.Specialization.RelationLattice
+Replayed Boyd.Specialization.SublevelSets
+Replayed Boyd.Specialization.Substitution
+Replayed Boyd.Specialization.TorsionRoots
+Replayed Boyd.Specialization.UnimodularMaps
+Replayed Boyd.Specialization.UnivariateQuotients
+Replayed Boyd.Statement
+Kernel replay passed for all 102 project modules and both audit modules.
+Verified the unconditional theorem, root-product form and explicit statement.

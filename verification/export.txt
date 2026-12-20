@@ -1,0 +1,23 @@
+Exporting the following targets and their transitive dependencies.
+FirstLimit.first_limit
+FirstLimit.first_limit_by_roots
+FirstLimit.irreducible_boyd
+FirstLimit.inner_integrable
+FirstLimit.outer_integrable
+Export SHA-256 4dec80b43c83971a6c40d105b4d646878622fdca26ae22326c85d2a56c035b8c
+Export includes 5 requested theorem bodies.
+Exported axioms Classical.choice, Quot.sound, propext
+Checking with leanchecker
+Lean default kernel accepts the solution
+Accepted by leanchecker
+Checking with leanchecker-paranoid
+Lean default kernel accepts the solution
+Accepted by leanchecker-paranoid
+Checking with lean4lean
+[anonymous]:thmDecl FractionalIdeal.eq_one_div_of_mul_eq_one_right: lean4lean took 3222
+[anonymous]:thmDecl Manuscript.D26.extendDerivFinset._proof_2: lean4lean took 69612
+[anonymous]:thmDecl Manuscript.D26.rosenlicht_exact_log: lean4lean took 1055
+[anonymous]:thmDecl Manuscript.D26.ax_theorem_powerSeries: lean4lean took 1137
+[anonymous]:thmDecl IntermediateField.algHomAdjoinIntegralEquiv_symm_apply_gen: lean4lean took 87602
+checked 79276 declarations
+Accepted by lean4lean
