@@ -1,6 +1,6 @@
 name = "Boyd"
 version = "0.1.0"
-defaultTargets = ["Boyd"]
+defaultTargets = ["Boyd", "Challenge", "Solution"]
 
 [[require]]
 name = "mathlib"
@@ -9,3 +9,11 @@ rev = "v4.37.0"
 
 [[lean_lib]]
 name = "Boyd"
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

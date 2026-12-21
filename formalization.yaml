@@ -1,0 +1,116 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "The first limit point of Mahler measures of nonreciprocal irreducibles"
+  description: >-
+    Unconditional Lean 4 formalization of the irreducible form of Boyd's
+    first-limit-point conjecture. Let S be the set of multiplicative Mahler
+    measures of irreducible nonreciprocal integer polynomials with nonzero
+    constant term (no monicity or degree bound). This development proves that
+    the derived set S' of accumulation points of S in R has least element
+    M(1 + x + y) = 1.38135644.... The proof establishes a sparse-quotient
+    length bound, an unconditional finite-dimensional monomial-substitution
+    bounded-relations theorem controlling common factors under specialization,
+    a sharp lower bound for multivariate Laurent polynomials of Newton
+    dimension at least two coprime to their reciprocals, and attainment via an
+    irreducible trinomial subsequence.
+  authors:
+    - "Zi Wang"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Zi Wang"
+
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11C08", "11R06", "30C80"]
+
+sources:
+  - title: "The first limit point of Mahler measures of nonreciprocal irreducibles"
+    authors:
+      - "Zi Wang"
+    id: "hexagon:2612.05457v1"
+    type: "paper"
+    location: "https://hexagonmath.org/2612.05457v1"
+    relationship: "formalizes"
+    license: "HEX 1.0"
+    author_endorsement: "participated"
+  - title: "Speculations concerning the range of Mahler's measure"
+    authors:
+      - "David W. Boyd"
+    type: "paper"
+    location: "https://ems.press/content/book-chapter-files/27392"
+    relationship: "background"
+    note: "Background exposition of Boyd's conjecture identifying M(1 + x + y) as the first limit point of nonreciprocal Mahler measures."
+
+related_formalizations: []
+
+status:
+  scope: >-
+    Formalizes the complete unconditional theorem for irreducible nonreciprocal
+    integer polynomials with nonzero constant term, imposing no monicity or
+    degree cutoff. Both the concise derived-set/Mathlib formulation
+    (BoydFirstLimit.first_limit) and the fully unfolded coefficient, complex
+    root, and iterated angular-integral formulation
+    (BoydFirstLimit.irreducible_boyd) are proved without sorry or custom
+    axioms. The general case allowing arbitrary reducible polynomials lies
+    outside the scope of this formalization.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI Codex"]
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.37.0, Mathlib v4.37.0, and OpenAI Codex"
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: >-
+        Iterative AI-assisted formalization of the companion manuscript
+        followed by automated full rebuild, statement comparison, axiom audit,
+        and leanchecker kernel replay.
+  spend_usd: "not tracked"
+  notes: >-
+    Both the companion manuscript and the 102-module Lean 4 proof were
+    primarily generated with OpenAI Codex and verified mechanically using Lean
+    4.37.0, Mathlib v4.37.0, scripts/verify.py, and leanchecker.
+
+fidelity:
+  divergences: >-
+    The companion manuscript cites a bounded-relations theorem of Bombieri,
+    Masser, and Zannier for multiplicative relations on curves. The Lean
+    formalization instead proves the required monomial-substitution instance
+    unconditionally in every finite dimension (Boyd/Curves/CommonComponents.lean)
+    so that the entire development depends only on the three standard Lean
+    axioms.
+
+review:
+  status: "unchecked"
+  reviewers:
+    - "none"
+  notes: >-
+    All 102 proof modules compile without warnings under Lean 4.37.0 and pass
+    automated independent statement checks, transitive axiom whitelisting
+    (propext, Classical.choice, Quot.sound), and leanchecker kernel replay
+    (recorded in verification/lean.txt). Independent human mathematical review
+    is pending.
+
+alignment:
+  namespace: "BoydFirstLimit"
+  statements:
+    - source: "Theorem 1.1 (th:limit)"
+      lean: "BoydFirstLimit.first_limit"
+      module: "Solution"
+      status: "proved"
+      note: "Proves IsLeast (derivedSet S) M(1 + x + y) via FirstLimit.first_limit in Boyd.FirstLimit."
+    - source: "Theorem 1.1 (th:limit), explicit unfolded statement"
+      lean: "BoydFirstLimit.irreducible_boyd"
+      module: "Solution"
+      status: "proved"
+      note: "Unfolds all conventions into coefficients, complex roots with multiplicity, punctured neighborhoods, and iterated angular integrals via FirstLimit.irreducible_boyd in Boyd.Explicit."
+
+acknowledgements: "Lean 4, Mathlib (v4.37.0), and OpenAI Codex."
