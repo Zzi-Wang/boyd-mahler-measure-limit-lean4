@@ -16,10 +16,14 @@ project:
     dimension at least two coprime to their reciprocals, and attainment via an
     irreducible trinomial subsequence.
   authors:
-    - "Zi Wang"
+    - name: "Zi Wang"
+      github: "Zzi-Wang"
+      orcid: "0009-0005-8461-1048"
   license: "Apache-2.0"
   responsible_maintainers:
-    - "Zi Wang"
+    - name: "Zi Wang"
+      github: "Zzi-Wang"
+      orcid: "0009-0005-8461-1048"
 
 classification:
   arxiv: ["math.NT"]
@@ -28,7 +32,8 @@ classification:
 sources:
   - title: "The first limit point of Mahler measures of nonreciprocal irreducibles"
     authors:
-      - "Zi Wang"
+      - name: "Zi Wang"
+        orcid: "0009-0005-8461-1048"
     id: "hexagon:2612.05457v1"
     type: "paper"
     location: "https://hexagonmath.org/2612.05457v1"
