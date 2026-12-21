@@ -5,7 +5,7 @@
 % The journal class supplies publication metadata in its first-page header.
 % Replace that header with the status of this manuscript.
 \fancypagestyle{firstpage}{%
-  \fancyhf{}\chead{\scriptsize Research manuscript, December 18, 2026}%
+  \fancyhf{}\chead{\scriptsize Research manuscript, December 21, 2026}%
   \cfoot{\footnotesize\thepage}}
 \setlength{\headheight}{12pt}
 \doinumber{}
@@ -30,6 +30,9 @@
 
 \title[The first limit point of nonreciprocal Mahler measures]
   {The first limit point of Mahler measures of nonreciprocal irreducibles}
+\author[Z. Wang]{Zi Wang}
+\address{Peking University}
+\email{1445734307wz@gmail.com}
 \date{}
 \subjclass[2020]{Primary 11C08, 11R06; Secondary 30C80}
 \keywords{Mahler measure, nonreciprocal polynomial, Boyd's conjecture}
@@ -137,12 +140,16 @@ sufficiently large \(k\). This proves \(\Rho\in\mathcal S'\).
 \input{boyd_bounds}
 
 \section*{Formal verification}
-The companion Lean development checks the sparse-quotient theorem, the
-multivariate lower bound, and membership of \(\Rho\) in \(\mathcal S'\).
-It also checks the specialization reduction from a finite-relation
-hypothesis. The general Bombieri--Masser--Zannier input in
-Lemma~\ref{lem:specialization} and the resulting unconditional
-least-element statement remain to be formalized.
+The companion Lean~4 formalization (102 modules, Lean~4.37.0 and Mathlib~v4.37.0)
+gives a complete, unconditional proof of Theorem~\ref{th:limit}, including the
+sparse-quotient theorem, the bounded-relations instance needed for monomial
+substitutions in every finite dimension, the multivariate lower bound, and
+attainment by the trinomial sequence. All project declarations depend only on
+Lean's three standard axioms (\texttt{propext}, \texttt{Classical.choice}, and
+\texttt{Quot.sound}), and the exported theorem bodies and transitive dependencies
+pass \texttt{leanchecker}, \texttt{leanchecker-paranoid}, and \texttt{lean4lean}.
+The full source code and verification logs are available at
+\url{https://github.com/Zzi-Wang/boyd-mahler-measure-limit-lean4}.
 
 \section*{AI USE DECLARATION}
 OpenAI Codex contributed to the development and drafting of the
