@@ -1,8 +1,8 @@
 # The first limit point of Mahler measures of nonreciprocal irreducibles
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25482763.svg)](https://doi.org/10.5281/zenodo.25482763)
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-22-000011.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000011) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25482763.svg)](https://doi.org/10.5281/zenodo.25482763)
 
-[Preprint (hexagon:2612.05457)](https://hexagonmath.org/2612.05457) · [Main theorem](Boyd/FirstLimit.lean#L25) · [Fully expanded statement](Boyd/Explicit.lean#L67) · [Proof guide](PROOF.md) · [Verification](verification/) · [Manuscript PDF](manuscript/Boyd_First_Limit.pdf)
+[Preprint (hexagon:2612.05457)](https://hexagonmath.org/2612.05457) · [Palomar Registry](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000011) · [Main theorem](Boyd/FirstLimit.lean#L25) · [Fully expanded statement](Boyd/Explicit.lean#L67) · [Proof guide](PROOF.md) · [Verification](verification/) · [Manuscript PDF](manuscript/Boyd_First_Limit.pdf)
 
 The Lean development proves the irreducible form of Boyd's first-limit-point conjecture. For a polynomial $P\in\mathbb Z[z]$ of degree $d$, put $P^{\mathrm{rev}}(z)=z^dP(z^{-1})$. Let $\mathcal S$ consist of the multiplicative Mahler measures $M(P)$ of polynomials irreducible in $\mathbb Z[z]$ satisfying $P(0)\ne 0$ and $P^{\mathrm{rev}}\ne\pm P$. Then
 
